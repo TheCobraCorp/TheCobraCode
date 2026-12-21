@@ -1,0 +1,41 @@
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+*.qlpreview/
+
+# Logs, caches, and local experiment outputs
+logs/
+cache/
+venv*/
+.venv/
+rcp_results/
+kuma_results/
+baseline_poster_stats.json
+
+# Course deliverables, literature, paper, and poster drafts (local only)
+Literature/
+Project-Proposal/
+Project_status_report/
+poster_figures/
+paper/
+
+# Local cluster / scratch scripts
+*.sbatch
+*.sh
+mael_recap.txt
+vllm_moe_hook.txt
+vllm_ep_dispatch.txt
+vllm_patch_targets.txt
+vllm_qwen_block.txt
+ablation_results.md
+apply_vllm_patch.py
+bench_*.py
+calib_pareto_sota.py
+cobra_gpu.py
+cobra_test_scripts.py
+compute_systems_metrics.py
+eval_*.py
+extract_baseline_stats.py
+generate_*.py
+parse_*.py
